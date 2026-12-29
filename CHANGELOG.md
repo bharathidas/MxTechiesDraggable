@@ -2,6 +2,14 @@
 
 All notable changes to the MxTechies Draggable widget are documented here.
 
+## [2.0.1] - 2026-12-29
+
+### Fixed
+
+-   Removed the unused `ReactDOM.findDOMNode` fallback of the bundled react-draggable library, which React 19 no longer
+    has and the Mendix Marketplace reported as a compatibility finding. Dragging works as before, and pages need no
+    changes.
+
 ## [2.0.0] - 2026-11-11
 
 Second public release, after 1.0.0. It brings together everything built since 1.0.0 (the internal builds listed

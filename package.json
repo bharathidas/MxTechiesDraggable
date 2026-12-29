@@ -1,7 +1,7 @@
 {
     "name": "mxtechiesdraggable-web",
     "widgetName": "MxTechiesDraggable",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Makes any Mendix content draggable, resizable, rotatable and sortable with the mouse, touch or keyboard. Multi-select and lasso, sortable lists and grids with cross-list moves, smart alignment and equal spacing guides, z-order, drop previews, touch long-press, layout snapshots, drop zones with accept rules, collision avoidance, auto-scroll, undo and persistence.",
     "copyright": "© MX Techies 2026",
     "license": "Apache-2.0",
@@ -25,6 +25,9 @@
         "node": "^22.18.0"
     },
     "scripts": {
+        "postinstall": "node scripts/patch-react-draggable.mjs",
+        "prebuild": "node scripts/patch-react-draggable.mjs",
+        "prerelease": "node scripts/patch-react-draggable.mjs",
         "build": "pluggable-widgets-tools build:ts",
         "dev": "pluggable-widgets-tools start:ts",
         "lint": "pluggable-widgets-tools lint",
